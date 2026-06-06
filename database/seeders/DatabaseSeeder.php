@@ -3,6 +3,8 @@
 namespace Database\Seeders;
 
 use App\Models\User;
+use App\Models\Chef;
+use App\Models\Recipe;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
@@ -22,9 +24,14 @@ class DatabaseSeeder extends Seeder
             'email' => 'test@example.com',
         ]);
 
-        $this->call([
-            ChefsTableSeeder::class,
-            RecipesTableSeeder::class,
-        ]);
+        // Crear 10 chefs
+        $chefs = Chef::factory(10)->create();
+
+        // Crear 30 recetas (3 por chef)
+        foreach ($chefs as $chef) {
+            Recipe::factory(3)->create([
+                'chef_id' => $chef->id,
+            ]);
+        }
     }
 }
