@@ -222,6 +222,7 @@
             <div class="nav-links">
                 <a href="{{ url('/') }}">Registros</a>
                 <a href="{{ url('/chefs-recetas') }}">Chefs y recetas</a>
+                <a href="{{ url('/recipes') }}">Catálogo</a>
             </div>
         </div>
     </nav>

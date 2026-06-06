@@ -29,4 +29,13 @@ class RecetasController extends Controller
             'totalRecetas' => $totalRecetas,
         ]);
     }
+
+    public function recipes()
+    {
+        $recipes = Recipe::with('chef')->get();
+
+        return view('recipes.index', [
+            'recipes' => $recipes,
+        ]);
+    }
 }
