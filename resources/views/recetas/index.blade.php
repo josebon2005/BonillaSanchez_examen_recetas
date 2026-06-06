@@ -10,19 +10,19 @@
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             padding: 20px;
         }
-        
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
         }
-        
+
         .header {
             background: white;
             padding: 30px;
@@ -31,18 +31,18 @@
             margin-bottom: 30px;
             text-align: center;
         }
-        
+
         .header h1 {
             color: #333;
             font-size: 2.5em;
             margin-bottom: 10px;
         }
-        
+
         .header p {
             color: #666;
             font-size: 1.1em;
         }
-        
+
         .status {
             background: #d4edda;
             border: 1px solid #c3e6cb;
@@ -53,21 +53,21 @@
             text-align: center;
             font-weight: bold;
         }
-        
+
         .sections {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 20px;
             margin-bottom: 30px;
         }
-        
+
         .section {
             background: white;
             padding: 25px;
             border-radius: 10px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
-        
+
         .section h2 {
             color: #667eea;
             margin-bottom: 20px;
@@ -75,17 +75,17 @@
             border-bottom: 3px solid #667eea;
             padding-bottom: 10px;
         }
-        
+
         .table-container {
             overflow-x: auto;
         }
-        
+
         table {
             width: 100%;
             border-collapse: collapse;
             margin-bottom: 15px;
         }
-        
+
         th {
             background-color: #667eea;
             color: white;
@@ -93,16 +93,16 @@
             text-align: left;
             font-weight: bold;
         }
-        
+
         td {
             padding: 12px;
             border-bottom: 1px solid #ddd;
         }
-        
+
         tr:hover {
             background-color: #f5f5f5;
         }
-        
+
         .empty-message {
             color: #999;
             font-style: italic;
@@ -111,7 +111,7 @@
             background-color: #f9f9f9;
             border-radius: 5px;
         }
-        
+
         .badge {
             display: inline-block;
             background-color: #764ba2;
@@ -120,7 +120,7 @@
             border-radius: 3px;
             font-size: 0.9em;
         }
-        
+
         .footer {
             background: white;
             padding: 20px;
@@ -129,7 +129,7 @@
             text-align: center;
             color: #666;
         }
-        
+
         .info-box {
             background: #e7f3ff;
             border-left: 4px solid #667eea;
@@ -137,7 +137,7 @@
             margin-bottom: 20px;
             border-radius: 4px;
         }
-        
+
         .info-box p {
             color: #333;
             margin: 5px 0;
@@ -147,23 +147,23 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>🍳 Sistema de Recetas</h1>
+            <h1>Sistema de Recetas</h1>
             <p>Examen - Base de datos configurada correctamente</p>
         </div>
-        
+
         <div class="status">
-            ✓ Base de datos conectada y migraciones ejecutadas correctamente
+            Base de datos conectada y migraciones ejecutadas correctamente
         </div>
-        
+
         <div class="info-box">
             <p><strong>Estado del Sistema:</strong></p>
             <p>Las tablas 'chefs' y 'recipes' han sido creadas exitosamente.</p>
             <p>La conexión a MySQL está funcionando correctamente.</p>
         </div>
-        
+
         <div class="sections">
             <div class="section">
-                <h2>👨‍🍳 Chefs</h2>
+                <h2>Chefs</h2>
                 <div class="table-container">
                     @if($chefs->isEmpty())
                         <div class="empty-message">
@@ -194,9 +194,9 @@
                 </div>
                 <p style="color: #999; font-size: 0.9em;">Total: {{ $chefs->count() }} chef(s)</p>
             </div>
-            
+
             <div class="section">
-                <h2>📖 Recetas</h2>
+                <h2>Recetas</h2>
                 <div class="table-container">
                     @if($recipes->isEmpty())
                         <div class="empty-message">
@@ -230,7 +230,7 @@
                 <p style="color: #999; font-size: 0.9em;">Total: {{ $recipes->count() }} receta(s)</p>
             </div>
         </div>
-        
+
         <div class="footer">
             <p>Sistema de Recetas - Examen Práctico</p>
             <p style="font-size: 0.9em; margin-top: 10px;">Tablas disponibles: chefs, recipes</p>

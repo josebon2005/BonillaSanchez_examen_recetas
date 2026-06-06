@@ -18,4 +18,15 @@ class RecetasController extends Controller
             'recipes' => $recipes,
         ]);
     }
+
+    public function chefRecetas()
+    {
+        $chefs = Chef::with('recipes')->get();
+        $totalRecetas = Recipe::count();
+        
+        return view('recetas.simple', [
+            'chefs' => $chefs,
+            'totalRecetas' => $totalRecetas,
+        ]);
+    }
 }

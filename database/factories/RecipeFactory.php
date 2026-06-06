@@ -17,15 +17,24 @@ class RecipeFactory extends Factory
      */
     public function definition(): array
     {
-        $wordCount = $this->faker->numberBetween(3, 5);
-        $words = [];
-        for ($i = 0; $i < $wordCount; $i++) {
-            $words[] = $this->faker->word();
-        }
+        $recipes = [
+            'Arroz con pollo',
+            'Enchiladas verdes',
+            'Tacos de carne asada',
+            'Sopa de tortilla',
+            'Pasta con salsa de tomate',
+            'Pollo en salsa',
+            'Pescado al ajillo',
+            'Lasaña de verduras',
+            'Tamalitos de elote',
+            'Flan de vainilla',
+            'Pastel de tres leches',
+            'Ensalada fresca',
+        ];
 
         return [
-            'title' => ucfirst(implode(' ', $words)),
-            'category' => $this->faker->randomElement(['entrada', 'plato fuerte', 'postre', 'bebida', 'sopa']),
+            'title' => $this->faker->randomElement($recipes),
+            'category' => $this->faker->randomElement(['Entrada', 'Plato fuerte', 'Postre', 'Bebida', 'Sopa']),
             'preparation_time' => $this->faker->numberBetween(10, 120),
             'chef_id' => null, // Se asignará desde el seeder
         ];

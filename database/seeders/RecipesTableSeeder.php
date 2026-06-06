@@ -2,9 +2,8 @@
 
 namespace Database\Seeders;
 
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
-use Illuminate\Database\Seeder;
 use App\Models\Recipe;
+use Illuminate\Database\Seeder;
 
 class RecipesTableSeeder extends Seeder
 {
@@ -14,29 +13,29 @@ class RecipesTableSeeder extends Seeder
     public function run(): void
     {
         Recipe::create([
-            'title' => 'Filete Mignon con Salsa de Champiñones',
-            'category' => 'Plato Fuerte',
+            'title' => 'Filete mignon con salsa de champiñones',
+            'category' => 'Plato fuerte',
             'preparation_time' => 45,
             'chef_id' => 1,
         ]);
 
         Recipe::create([
-            'title' => 'Sopa a la Cebolla',
+            'title' => 'Sopa de cebolla',
             'category' => 'Entrada',
             'preparation_time' => 30,
             'chef_id' => 2,
         ]);
 
         Recipe::create([
-            'title' => 'Tarta Tatin',
+            'title' => 'Tarta tatin',
             'category' => 'Postre',
             'preparation_time' => 50,
             'chef_id' => 2,
         ]);
 
         Recipe::create([
-            'title' => 'Pizza Margherita Gourmet',
-            'category' => 'Plato Fuerte',
+            'title' => 'Pizza margarita gourmet',
+            'category' => 'Plato fuerte',
             'preparation_time' => 40,
             'chef_id' => 3,
         ]);
