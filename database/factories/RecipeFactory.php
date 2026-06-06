@@ -18,24 +18,24 @@ class RecipeFactory extends Factory
     public function definition(): array
     {
         $recipes = [
-            'Arroz con pollo',
-            'Enchiladas verdes',
-            'Tacos de carne asada',
-            'Sopa de tortilla',
-            'Pasta con salsa de tomate',
-            'Pollo en salsa',
-            'Pescado al ajillo',
-            'Lasaña de verduras',
-            'Tamalitos de elote',
-            'Flan de vainilla',
-            'Pastel de tres leches',
-            'Ensalada fresca',
+            'Pepián de pollo',
+            'Jocón de pollo',
+            'Hilachas de res',
+            'Caldo de res',
+            'Tamal colorado',
+            'Chuchitos',
+            'Tostadas de guacamol',
+            'Enchiladas guatemaltecas',
+            'Rellenitos de plátano',
+            'Atol de elote',
+            'Arroz con leche',
+            'Pollo en crema',
         ];
 
         return [
             'title' => $this->faker->randomElement($recipes),
             'category' => $this->faker->randomElement(['Entrada', 'Plato fuerte', 'Postre', 'Bebida', 'Sopa']),
-            'preparation_time' => $this->faker->numberBetween(10, 120),
+            'preparation_time' => $this->faker->numberBetween(20, 120),
             'chef_id' => null, // Se asignará desde el seeder
         ];
     }

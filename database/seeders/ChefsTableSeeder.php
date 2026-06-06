@@ -2,9 +2,8 @@
 
 namespace Database\Seeders;
 
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
-use Illuminate\Database\Seeder;
 use App\Models\Chef;
+use Illuminate\Database\Seeder;
 
 class ChefsTableSeeder extends Seeder
 {
@@ -14,18 +13,18 @@ class ChefsTableSeeder extends Seeder
     public function run(): void
     {
         Chef::create([
-            'name' => 'Gordon Ramsay',
-            'speciality' => 'Cocina Francesa',
+            'name' => 'María López',
+            'speciality' => 'Cocina guatemalteca',
         ]);
 
         Chef::create([
-            'name' => 'Julia Child',
-            'speciality' => 'Cocina Francesa Clásica',
+            'name' => 'Carlos Méndez',
+            'speciality' => 'Repostería tradicional',
         ]);
 
         Chef::create([
-            'name' => 'Wolfgang Puck',
-            'speciality' => 'Cocina Californiana Moderna',
+            'name' => 'Ana Martínez',
+            'speciality' => 'Cocina casera',
         ]);
     }
 }

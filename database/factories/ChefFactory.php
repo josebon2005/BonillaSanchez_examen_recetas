@@ -17,9 +17,35 @@ class ChefFactory extends Factory
      */
     public function definition(): array
     {
+        $names = [
+            'María López',
+            'Carlos Méndez',
+            'Ana Martínez',
+            'José Ramírez',
+            'Sofía Hernández',
+            'Luis Morales',
+            'Claudia Pérez',
+            'Fernando García',
+            'Gabriela Castillo',
+            'Diego Fuentes',
+        ];
+
+        $specialities = [
+            'Cocina guatemalteca',
+            'Cocina casera',
+            'Repostería tradicional',
+            'Comida típica',
+            'Panadería artesanal',
+            'Cocina vegetariana',
+            'Mariscos',
+            'Parrilladas',
+            'Sopas y caldos',
+            'Antojitos',
+        ];
+
         return [
-            'name' => $this->faker->name(),
-            'speciality' => $this->faker->word(),
+            'name' => $this->faker->randomElement($names),
+            'speciality' => $this->faker->randomElement($specialities),
         ];
     }
 }
